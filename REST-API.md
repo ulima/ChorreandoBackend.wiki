@@ -1,9 +1,9 @@
 /login
  POST
 
-/momentos
- GET:
-  queryParameters:
+/momentos  
+ GET:  
+  queryParameters:  
   /{idUsuario} : Código de usuario del cual se listarán los momentos.
   response:
    `{`
