@@ -2,10 +2,10 @@
  POST
 
 /momentos  
- GET:  
-  queryParameters:   
-  /{idUsuario} : Código de usuario del cual se listarán los momentos.  
-  response:  
+ * GET:  
+  * queryParameters:   
+  * /{idUsuario} : Código de usuario del cual se listarán los momentos.  
+  * response:  
    ```
    {  
     "msgStatus" : "OK",  
@@ -30,18 +30,20 @@
     ]  
    }  
    ```
- POST  
-  request:  
-   foto: una imagen del momento  
-   idUsuario: código del usuario que realiza la publicación  
-   lugar: lugar ingresado por el usuario  
-   fecha: fecha de realizada la publicación  
-   latitud:  latitud del lugar
-   longitud: longitud del lugar 
-  response:  
-   `{`  
-    `"msgStatus" : "OK",`  
-    `"msgError" : ""`  
-   `}`  
+ * POST  
+  * request:  
+    * foto: una imagen del momento  
+    * idUsuario: código del usuario que realiza la publicación  
+    * lugar: lugar ingresado por el usuario  
+    * fecha: fecha de realizada la publicación  
+    * latitud:  latitud del lugar
+    * longitud: longitud del lugar 
+   * response:  
+   ```
+   {  
+    "msgStatus" : "OK",  
+    "msgError" : ""  
+   }  
+   ```
 
 /amigos  
